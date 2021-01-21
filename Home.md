@@ -1,0 +1,1 @@
+## [안전궁금해 Wiki 보러가기](https://github.com/codestates/mytownsecurity_client/wiki)
